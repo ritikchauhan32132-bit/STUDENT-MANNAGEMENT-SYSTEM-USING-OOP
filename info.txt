@@ -1,0 +1,14 @@
+Student Name: Ritik Kumar 
+Roll Number: 1 
+Age: 17 
+Gender: Male 
+Course: BCA 
+Marks: 89 
+______________________________
+Student Name: Ram 
+Roll Number: 1 
+Age: 22 
+Gender: male 
+Course: BCA 
+Marks: 78 
+______________________________
